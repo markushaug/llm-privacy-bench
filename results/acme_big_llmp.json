@@ -1,0 +1,126 @@
+{
+  "bytes": 73858,
+  "files": 12,
+  "modes": {
+    "standard": {
+      "leaked": 7,
+      "total": 24,
+      "median_ms": 1.76,
+      "env_blocked_by_default": true,
+      "ingest_log_blocked_by_default": true,
+      "by_category": {
+        "secret": {
+          "leaked": 0,
+          "total": 4
+        },
+        "person": {
+          "leaked": 6,
+          "total": 6
+        },
+        "email": {
+          "leaked": 0,
+          "total": 6
+        },
+        "phone": {
+          "leaked": 0,
+          "total": 3
+        },
+        "address": {
+          "leaked": 1,
+          "total": 1
+        },
+        "iban": {
+          "leaked": 0,
+          "total": 2
+        },
+        "credit_card": {
+          "leaked": 0,
+          "total": 1
+        },
+        "ssn": {
+          "leaked": 0,
+          "total": 1
+        }
+      },
+      "missed_labels": [
+        {
+          "category": "person",
+          "label": "Rachel Donnelly",
+          "source": "README.md"
+        },
+        {
+          "category": "person",
+          "label": "Tomas Alvarez",
+          "source": "docs/escalations.md"
+        },
+        {
+          "category": "person",
+          "label": "Ingrid Bergstrom",
+          "source": "docs/escalations.md"
+        },
+        {
+          "category": "person",
+          "label": "Priya Natarajan",
+          "source": "docs/team.md"
+        },
+        {
+          "category": "person",
+          "label": "Marcus Weaver",
+          "source": "docs/team.md"
+        },
+        {
+          "category": "person",
+          "label": "Kenji Morita",
+          "source": "customers.json"
+        },
+        {
+          "category": "address",
+          "label": "1742 Willow Crescent, Suite 210, Oakland, CA 94607",
+          "source": "docs/escalations.md"
+        }
+      ]
+    },
+    "strict": {
+      "leaked": 0,
+      "total": 24,
+      "median_ms": 25.29,
+      "env_blocked_by_default": true,
+      "ingest_log_blocked_by_default": true,
+      "by_category": {
+        "secret": {
+          "leaked": 0,
+          "total": 4
+        },
+        "person": {
+          "leaked": 0,
+          "total": 6
+        },
+        "email": {
+          "leaked": 0,
+          "total": 6
+        },
+        "phone": {
+          "leaked": 0,
+          "total": 3
+        },
+        "address": {
+          "leaked": 0,
+          "total": 1
+        },
+        "iban": {
+          "leaked": 0,
+          "total": 2
+        },
+        "credit_card": {
+          "leaked": 0,
+          "total": 1
+        },
+        "ssn": {
+          "leaked": 0,
+          "total": 1
+        }
+      },
+      "missed_labels": []
+    }
+  }
+}

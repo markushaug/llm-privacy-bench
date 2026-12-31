@@ -1,0 +1,29 @@
+{
+ "system": "privaite_minilm",
+ "title": "PrivAiTe 0.8.5 (minilm · ONNX CPU + Presidio)",
+ "started": "2026-12-30T14:51:27+00:00",
+ "machine": {
+  "platform": "macOS-27.3.1-arm64-arm-64bit",
+  "cpu": "Apple M4 Max",
+  "memory_gb": 36,
+  "python": "3.12.9"
+ },
+ "versions": {
+  "privaite": "0.8.5",
+  "presidio-analyzer": "2.2.366",
+  "onnxruntime": "1.32.0",
+  "spacy": "3.8.21",
+  "transformers": "5.24.1",
+  "gliner": "not installed",
+  "torch": "not installed"
+ },
+ "preset": "minilm",
+ "onnx_model": null,
+ "onnx_variant": "q4",
+ "changed_from_default": {
+  "presidio.languages": "document language only",
+  "onnx.device": "cpu",
+  "gliner.device": "cpu"
+ },
+ "threads": 8
+}

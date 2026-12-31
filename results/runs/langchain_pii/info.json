@@ -1,0 +1,27 @@
+{
+ "system": "langchain_pii",
+ "title": "LangChain 1.4 PIIMiddleware",
+ "started": "2026-12-30T14:55:28+00:00",
+ "machine": {
+  "platform": "macOS-27.3.1-arm64-arm-64bit",
+  "cpu": "Apple M4 Max",
+  "memory_gb": 36,
+  "python": "3.12.9"
+ },
+ "versions": {
+  "langchain": "1.4.4",
+  "langchain-core": "1.6.9"
+ },
+ "types": [
+  "email",
+  "credit_card",
+  "ip",
+  "mac_address",
+  "url"
+ ],
+ "strategy": "redact",
+ "changed_from_default": {
+  "apply_to_output": true,
+  "apply_to_tool_results": true
+ }
+}

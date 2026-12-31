@@ -1,0 +1,19 @@
+{
+ "system": "llm_shield_proxy",
+ "title": "LLM-Shield-Proxy (local HTTP proxy)",
+ "started": "2026-12-30T14:54:37+00:00",
+ "machine": {
+  "platform": "macOS-27.3.1-arm64-arm-64bit",
+  "cpu": "Apple M4 Max",
+  "memory_gb": 36,
+  "python": "3.12.9"
+ },
+ "versions": {
+  "llm-shield-proxy": "1.17.0"
+ },
+ "profile": "balanced (default; Tier 1/2 deterministic patterns, Tier 3 NER off by default)",
+ "changed_from_default": {
+  "TELEMETRY_ENABLED": "false",
+  "AUDIT_DURABILITY": "best_effort"
+ }
+}

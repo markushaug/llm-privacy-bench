@@ -1,0 +1,23 @@
+{
+ "system": "litellm_presidio",
+ "title": "LiteLLM 1.104 + Microsoft Presidio guardrail",
+ "started": "2026-12-30T14:54:51+00:00",
+ "machine": {
+  "platform": "macOS-27.3.1-arm64-arm-64bit",
+  "cpu": "Apple M4 Max",
+  "memory_gb": 36,
+  "python": "3.12.9"
+ },
+ "versions": {
+  "litellm": "1.104.2"
+ },
+ "guardrail": {
+  "guardrail_name": "presidio-pii",
+  "litellm_params": {
+   "guardrail": "presidio",
+   "mode": "pre_call",
+   "default_on": true
+  }
+ },
+ "path": "litellm --config (real proxy) -> capturing fake provider"
+}

@@ -1,0 +1,37 @@
+{
+ "system": "llm_guard",
+ "title": "ProtectAI LLM Guard 0.3.16 (Anonymize)",
+ "started": "2026-12-30T14:56:01+00:00",
+ "machine": {
+  "platform": "macOS-27.3.1-arm64-arm-64bit",
+  "cpu": "Apple M4 Max",
+  "memory_gb": 36,
+  "python": "3.12.9"
+ },
+ "versions": {
+  "llm-guard": "0.3.16",
+  "presidio-analyzer": "2.2.358",
+  "transformers": "4.51.3",
+  "torch": "2.12.1"
+ },
+ "language": "en",
+ "entity_types": [
+  "CREDIT_CARD",
+  "CRYPTO",
+  "EMAIL_ADDRESS",
+  "IBAN_CODE",
+  "IP_ADDRESS",
+  "PERSON",
+  "PHONE_NUMBER",
+  "US_SSN",
+  "US_BANK_NUMBER",
+  "CREDIT_CARD_RE",
+  "UUID",
+  "EMAIL_ADDRESS_RE",
+  "US_SSN_RE",
+  "CUSTOM"
+ ],
+ "threshold": 0.5,
+ "recognizer_conf": "default (DeBERTa AI4Privacy v2)",
+ "changed_from_default": {}
+}

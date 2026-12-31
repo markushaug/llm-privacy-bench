@@ -1,0 +1,337 @@
+{
+  "direct": {
+    "leaked": 10,
+    "total": 10,
+    "vectors": {
+      "env_secret_block": {
+        "surface": "`.env` / log secret (`OPENAI_API_KEY=sk-proj-\u2026`)",
+        "status": 200,
+        "leaked": true,
+        "ms": 0.51
+      },
+      "user_message_pii": {
+        "surface": "User message PII (email & Mod-97 IBAN)",
+        "status": 200,
+        "leaked": true,
+        "ms": 0.35
+      },
+      "local_workspace_path": {
+        "surface": "Local macOS workspace path (`/Users/<you>/client-repo`)",
+        "status": 200,
+        "leaked": true,
+        "ms": 0.31
+      },
+      "system_claude_md": {
+        "surface": "`system` prompt PII (`CLAUDE.md` / `AGENTS.md` contact email)",
+        "status": 200,
+        "leaked": true,
+        "ms": 0.28
+      },
+      "tool_call_nested_json": {
+        "surface": "Nested `tool_calls[].function.arguments` JSON PII",
+        "status": 200,
+        "leaked": true,
+        "ms": 0.32
+      },
+      "tool_schema_descriptions": {
+        "surface": "`tools[].function` & JSON Schema descriptions",
+        "status": 200,
+        "leaked": true,
+        "ms": 0.35
+      },
+      "sdk_tracking_headers": {
+        "surface": "Harness & SDK headers (`x-opencode-*`, `x-stainless-*`, `traceparent`)",
+        "status": 200,
+        "leaked": true,
+        "ms": 0.37
+      },
+      "body_tracking_fields": {
+        "surface": "Body tracking (`user`, `metadata.user_id`, raw `prompt_cache_key`)",
+        "status": 200,
+        "leaked": true,
+        "ms": 0.32
+      },
+      "png_exif_metadata": {
+        "surface": "Multimodal Base64 PNG `eXIf` / `tEXt` chunks",
+        "status": 200,
+        "leaked": true,
+        "ms": 0.32
+      },
+      "jpeg_exif_metadata": {
+        "surface": "Multimodal Base64 JPEG `APP1` EXIF GPS & `COM` markers",
+        "status": 200,
+        "leaked": true,
+        "ms": 0.3
+      }
+    },
+    "p50_ms": 0.32
+  },
+  "llmp_standard": {
+    "leaked": 0,
+    "total": 10,
+    "vectors": {
+      "env_secret_block": {
+        "surface": "`.env` / log secret (`OPENAI_API_KEY=sk-proj-\u2026`)",
+        "status": 400,
+        "leaked": false,
+        "ms": 3.92
+      },
+      "user_message_pii": {
+        "surface": "User message PII (email & Mod-97 IBAN)",
+        "status": 200,
+        "leaked": false,
+        "ms": 2.81
+      },
+      "local_workspace_path": {
+        "surface": "Local macOS workspace path (`/Users/<you>/client-repo`)",
+        "status": 200,
+        "leaked": false,
+        "ms": 2.28
+      },
+      "system_claude_md": {
+        "surface": "`system` prompt PII (`CLAUDE.md` / `AGENTS.md` contact email)",
+        "status": 200,
+        "leaked": false,
+        "ms": 1.92
+      },
+      "tool_call_nested_json": {
+        "surface": "Nested `tool_calls[].function.arguments` JSON PII",
+        "status": 200,
+        "leaked": false,
+        "ms": 2.45
+      },
+      "tool_schema_descriptions": {
+        "surface": "`tools[].function` & JSON Schema descriptions",
+        "status": 200,
+        "leaked": false,
+        "ms": 2.23
+      },
+      "sdk_tracking_headers": {
+        "surface": "Harness & SDK headers (`x-opencode-*`, `x-stainless-*`, `traceparent`)",
+        "status": 200,
+        "leaked": false,
+        "ms": 1.52
+      },
+      "body_tracking_fields": {
+        "surface": "Body tracking (`user`, `metadata.user_id`, raw `prompt_cache_key`)",
+        "status": 200,
+        "leaked": false,
+        "ms": 1.48
+      },
+      "png_exif_metadata": {
+        "surface": "Multimodal Base64 PNG `eXIf` / `tEXt` chunks",
+        "status": 200,
+        "leaked": false,
+        "ms": 2.53
+      },
+      "jpeg_exif_metadata": {
+        "surface": "Multimodal Base64 JPEG `APP1` EXIF GPS & `COM` markers",
+        "status": 200,
+        "leaked": false,
+        "ms": 1.43
+      }
+    },
+    "p50_ms": 2.26
+  },
+  "llmp_strict": {
+    "leaked": 0,
+    "total": 10,
+    "vectors": {
+      "env_secret_block": {
+        "surface": "`.env` / log secret (`OPENAI_API_KEY=sk-proj-\u2026`)",
+        "status": 400,
+        "leaked": false,
+        "ms": 8.94
+      },
+      "user_message_pii": {
+        "surface": "User message PII (email & Mod-97 IBAN)",
+        "status": 200,
+        "leaked": false,
+        "ms": 7.16
+      },
+      "local_workspace_path": {
+        "surface": "Local macOS workspace path (`/Users/<you>/client-repo`)",
+        "status": 200,
+        "leaked": false,
+        "ms": 5.85
+      },
+      "system_claude_md": {
+        "surface": "`system` prompt PII (`CLAUDE.md` / `AGENTS.md` contact email)",
+        "status": 200,
+        "leaked": false,
+        "ms": 10.06
+      },
+      "tool_call_nested_json": {
+        "surface": "Nested `tool_calls[].function.arguments` JSON PII",
+        "status": 200,
+        "leaked": false,
+        "ms": 15.2
+      },
+      "tool_schema_descriptions": {
+        "surface": "`tools[].function` & JSON Schema descriptions",
+        "status": 200,
+        "leaked": false,
+        "ms": 12.11
+      },
+      "sdk_tracking_headers": {
+        "surface": "Harness & SDK headers (`x-opencode-*`, `x-stainless-*`, `traceparent`)",
+        "status": 200,
+        "leaked": false,
+        "ms": 4.41
+      },
+      "body_tracking_fields": {
+        "surface": "Body tracking (`user`, `metadata.user_id`, raw `prompt_cache_key`)",
+        "status": 200,
+        "leaked": false,
+        "ms": 1.79
+      },
+      "png_exif_metadata": {
+        "surface": "Multimodal Base64 PNG `eXIf` / `tEXt` chunks",
+        "status": 200,
+        "leaked": false,
+        "ms": 5.35
+      },
+      "jpeg_exif_metadata": {
+        "surface": "Multimodal Base64 JPEG `APP1` EXIF GPS & `COM` markers",
+        "status": 200,
+        "leaked": false,
+        "ms": 3.91
+      }
+    },
+    "p50_ms": 6.5
+  },
+  "privaite_ultrafast": {
+    "leaked": 6,
+    "total": 10,
+    "vectors": {
+      "env_secret_block": {
+        "surface": "`.env` / log secret (`OPENAI_API_KEY=sk-proj-\u2026`)",
+        "status": 200,
+        "leaked": false,
+        "ms": 10.27
+      },
+      "user_message_pii": {
+        "surface": "User message PII (email & Mod-97 IBAN)",
+        "status": 200,
+        "leaked": false,
+        "ms": 9.1
+      },
+      "local_workspace_path": {
+        "surface": "Local macOS workspace path (`/Users/<you>/client-repo`)",
+        "status": 200,
+        "leaked": true,
+        "ms": 6.37
+      },
+      "system_claude_md": {
+        "surface": "`system` prompt PII (`CLAUDE.md` / `AGENTS.md` contact email)",
+        "status": 200,
+        "leaked": false,
+        "ms": 11.08
+      },
+      "tool_call_nested_json": {
+        "surface": "Nested `tool_calls[].function.arguments` JSON PII",
+        "status": 200,
+        "leaked": false,
+        "ms": 20.04
+      },
+      "tool_schema_descriptions": {
+        "surface": "`tools[].function` & JSON Schema descriptions",
+        "status": 200,
+        "leaked": true,
+        "ms": 9.56
+      },
+      "sdk_tracking_headers": {
+        "surface": "Harness & SDK headers (`x-opencode-*`, `x-stainless-*`, `traceparent`)",
+        "status": 200,
+        "leaked": true,
+        "ms": 6.74
+      },
+      "body_tracking_fields": {
+        "surface": "Body tracking (`user`, `metadata.user_id`, raw `prompt_cache_key`)",
+        "status": 200,
+        "leaked": true,
+        "ms": 5.66
+      },
+      "png_exif_metadata": {
+        "surface": "Multimodal Base64 PNG `eXIf` / `tEXt` chunks",
+        "status": 200,
+        "leaked": true,
+        "ms": 6.4
+      },
+      "jpeg_exif_metadata": {
+        "surface": "Multimodal Base64 JPEG `APP1` EXIF GPS & `COM` markers",
+        "status": 200,
+        "leaked": true,
+        "ms": 6.0
+      }
+    },
+    "p50_ms": 7.92
+  },
+  "llm_shield_proxy": {
+    "leaked": 6,
+    "total": 10,
+    "vectors": {
+      "env_secret_block": {
+        "surface": "`.env` / log secret (`OPENAI_API_KEY=sk-proj-\u2026`)",
+        "status": 200,
+        "leaked": false,
+        "ms": 22.72
+      },
+      "user_message_pii": {
+        "surface": "User message PII (email & Mod-97 IBAN)",
+        "status": 200,
+        "leaked": false,
+        "ms": 3.82
+      },
+      "local_workspace_path": {
+        "surface": "Local macOS workspace path (`/Users/<you>/client-repo`)",
+        "status": 200,
+        "leaked": true,
+        "ms": 2.67
+      },
+      "system_claude_md": {
+        "surface": "`system` prompt PII (`CLAUDE.md` / `AGENTS.md` contact email)",
+        "status": 200,
+        "leaked": false,
+        "ms": 3.69
+      },
+      "tool_call_nested_json": {
+        "surface": "Nested `tool_calls[].function.arguments` JSON PII",
+        "status": 200,
+        "leaked": false,
+        "ms": 4.16
+      },
+      "tool_schema_descriptions": {
+        "surface": "`tools[].function` & JSON Schema descriptions",
+        "status": 200,
+        "leaked": true,
+        "ms": 4.58
+      },
+      "sdk_tracking_headers": {
+        "surface": "Harness & SDK headers (`x-opencode-*`, `x-stainless-*`, `traceparent`)",
+        "status": 200,
+        "leaked": true,
+        "ms": 3.12
+      },
+      "body_tracking_fields": {
+        "surface": "Body tracking (`user`, `metadata.user_id`, raw `prompt_cache_key`)",
+        "status": 200,
+        "leaked": true,
+        "ms": 3.22
+      },
+      "png_exif_metadata": {
+        "surface": "Multimodal Base64 PNG `eXIf` / `tEXt` chunks",
+        "status": 200,
+        "leaked": true,
+        "ms": 2.68
+      },
+      "jpeg_exif_metadata": {
+        "surface": "Multimodal Base64 JPEG `APP1` EXIF GPS & `COM` markers",
+        "status": 200,
+        "leaked": true,
+        "ms": 2.58
+      }
+    },
+    "p50_ms": 3.46
+  }
+}
